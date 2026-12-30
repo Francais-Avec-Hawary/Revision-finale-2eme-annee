@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>الفرنسية مع الهواري – Révision finale</title>
+<style>
+:root{--b:#2457c5;--y:#fff6d1;--r:#e5484d;--g:#1f9d55;--t:#1c2b4a}
+*{box-sizing:border-box}body{margin:0;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;background:var(--y);color:var(--t);font-size:18px}
+header{background:linear-gradient(135deg,#2457c5,#4b86f0);color:#fff;text-align:center;padding:10px 8px}
+header h1{margin:0;font-size:30px}header small{opacity:.9}
+nav{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+button{font:inherit;cursor:pointer;border:0;border-radius:14px;padding:10px 16px;background:var(--b);color:#fff;box-shadow:0 3px 0 #17387f}
+button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,input:focus-visible{outline:3px solid #ffb300}
+nav button{background:#fff;color:var(--b);box-shadow:none;padding:6px 12px}nav .on{background:#ffd43b;color:#5a4300}
+.red{background:var(--r);box-shadow:0 3px 0 #a52a2e}
+#dash{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 2px 8px #0003;padding:8px 12px;font-size:15px}
+.bar{height:12px;background:#dbe5fb;border-radius:9px;overflow:hidden;margin:4px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2457c5,#e5484d);transition:width .6s}
+main{max-width:860px;margin:auto;padding:10px}
+.view::before{content:"الفرنسية مع الهواري";display:block;text-align:center;font-weight:bold;font-size:22px;color:var(--b);padding:8px 0}.view[hidden]{display:none}
+.card{background:#fff;border-radius:22px;box-shadow:0 4px 14px #0002;padding:16px;margin:14px 0}
+h2{margin:6px 0;color:var(--b)}h3{margin:4px 0}.big{font-size:56px;text-align:center}
+.wel{text-align:center;border:4px solid #ffd43b}
+input{font:inherit;padding:10px;border:3px solid #b9c9ee;border-radius:12px;margin:6px 4px;max-width:100%}
+input.ok{border-color:var(--g)}input.no{border-color:var(--r)}
+.q{border:3px solid #e3eaf9;border-radius:16px;padding:10px;margin:10px 0;transition:.3s}
+.q.good{border-color:var(--g);background:#e8f8ee}.q.bad{border-color:var(--r);background:#fdecec}
+.p{font-weight:bold;margin-bottom:6px}.ct{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.o{background:#fff;color:var(--t);border:3px solid #b9c9ee;box-shadow:none;font-size:20px;min-width:64px}
+.o.ok{background:var(--g);color:#fff;border-color:var(--g)}.o.no{background:var(--r);color:#fff;border-color:var(--r)}.o.sel{background:#ffd43b;border-color:#e0a800}
+.out,.pool{display:flex;flex-wrap:wrap;gap:6px;width:100%;min-height:48px;padding:4px;border-radius:12px}.out{background:#eef3ff}
+.fb{min-height:22px;font-weight:bold}.good .fb{color:var(--g)}.bad .fb{color:var(--r)}
+.rc{text-align:center;background:#fff6d1;border-radius:16px;padding:10px;margin-top:8px}.tr{font-size:64px;animation:pop 1s ease 2}
+@keyframes pop{50%{transform:scale(1.3) rotate(8deg)}}@media(prefers-reduced-motion:reduce){.tr{animation:none}.bar i{transition:none}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;text-align:center}.grid div{background:#eef3ff;border-radius:14px;padding:8px;font-size:14px}.grid b{display:block;font-size:26px;color:var(--b)}
+.chart{display:flex;align-items:flex-end;gap:3px;height:140px}.chart i{flex:1;background:#cfd8ee;border-radius:4px 4px 0 0}.chart .g{background:var(--g)}.chart .y{background:#f5b301}.chart .r{background:var(--r)}
+.nv{display:flex;justify-content:space-between;margin:10px 0}#dots{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}#dots button{padding:4px 8px;font-size:13px;background:#dbe5fb;color:var(--t);box-shadow:none}#dots .dn{background:#9ed8b3}#dots .cur{outline:3px solid #ffb300}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid #dbe5fb;padding:5px;text-align:left}
+footer{text-align:center;padding:14px}
+@media print{header nav,#dash,.np,footer{display:none}body{background:#fff}.card{box-shadow:none;border:1px solid #ccc}}
+</style></head><body>
+<header><h1>الفرنسية مع الهواري</h1><small>Français avec Hawary · Interactive French Learning Experience</small>
+<nav><button data-v=0 class=on>📚 Révision</button><button data-v=1>🏆 Examen</button><button data-v=2>📈 Mon progrès</button><button data-v=3>📄 Rapport</button><button id=sn title="Son">🔊</button></nav></header>
+<div id=dash></div>
+<main>
+<div class=view id=v0><div class="card wel"><h2>Bienvenue dans la révision finale !</h2><div class=big>🇫🇷📚🥐✏️</div><p>Salut ! Fais les exercices, gagne des étoiles et prépare ton grand examen. Bon courage !</p><input id=nm placeholder="Ton prénom…" maxlength=30><br><button id=go>COMMENCER LA RÉVISION</button></div><div id=ex></div></div>
+<div class=view id=v1 hidden><div id=x></div></div>
+<div class=view id=v2 hidden><div id=pg></div></div>
+<div class=view id=v3 hidden><div id=rp></div></div>
+</main>
+<footer class=np><button id=rs class=red>Effacer mon progrès</button></footer>
+<script>
+const TP=["Les verbes être et avoir","Les couleurs","Les moyens de transport","Les magasins","Les jours de la semaine","Les nombres jusqu'à 60","Où part-on ?","Les traits","Le féminin et le masculin"],
+TI=["🧑","🎨","🚆","🏪","📅","🔢","🏝️","👓","👧"],
+REC=["Révise la conjugaison de être et avoir : je suis, tu es, elle est, j'ai, tu as.","Révise les couleurs et dis la couleur de chaque objet.","Entraîne-toi : en train, en avion, en bus, à pied.","Revois les magasins : librairie, pharmacie, magasin de vélos, magasin de plage.","Récite les jours de la semaine dans l'ordre.","Entraîne-toi à lire et écrire les nombres de 30 à 60.","Revois les lieux : île, volcan, mer, montagne, forêt.","Revois les traits : cheveux, yeux, lunettes, boucles d'oreilles.","Révise le féminin et le masculin : grand/grande, petit/petite."];
+// q format: "prompt|answer|wrong1,wrong2" (choice) · "t:prompt|answer" (écris) · "o:phrase" (remets en ordre)
+const D=[
+[["QCM · Choisis la bonne réponse",["Tu ___ un frère.|as|a,ai","Je ___ content.|suis|est,es","J'___ huit ans.|ai|a,as","Tu ___ petit.|es|est,suis"]],["Relie · Je … / Elle …",["Je …|suis content.|est grande.,as un frère.","J' …|ai huit ans.|est grande.,suis content.","Tu …|as un frère.|ai huit ans.,est grande.","Elle …|est grande.|as un frère.,suis content."]],["Vrai ou Faux",["J'ai huit ans.|Vrai|Faux","Je suis dix ans.|Faux|Vrai","Tu as un frère.|Vrai|Faux","Elle a grande.|Faux|Vrai"]],["Écris le bon verbe",["t:Je ___ content. (être)|suis","t:Tu ___ huit ans. (avoir)|as","t:Elle ___ petite. (être)|est","t:J'___ un chat. (avoir)|ai"]]],
+[["Choisis la bonne image",["Choisis : rouge|🔴|🟡,🔵","Choisis : jaune|🟡|🔴,🟢","Choisis : bleu|🔵|🟣,🟢","Choisis : vert|🟢|🔴,🟡"]],["QCM · La bonne couleur",["La voiture est ___ .|jaune|rouge,bleu","Le bus est ___ .|rouge|vert,rose","Le train est ___ .|rose|bleu,jaune","Le masque est ___ .|bleu|vert,rouge"]],["Vrai ou Faux",["Le bus est rouge.|Vrai|Faux","La voiture est verte.|Faux|Vrai","Le train est rose.|Vrai|Faux","Le masque est jaune.|Faux|Vrai"]]],
+[["Choisis la bonne image",["Je voyage en avion.|✈️|🚂,🚶","Je voyage en train.|🚂|✈️,🚌","Je voyage à pied.|🚶|🚌,🚗","Je voyage en bus.|🚌|🚗,🚂"]],["Complète la phrase",["🚂 Je voyage ___ .|en train|en avion,à pied","✈️ Je voyage ___ .|en avion|en bus,à pied","🚗 Je voyage ___ .|en voiture|en train,à pied","🚶 Je voyage ___ .|à pied|en avion,en bus"]],["Remets les mots en ordre",["o:Laura voyage en train.","o:Léo voyage en avion.","o:Je voyage à pied.","o:Je voyage en bus."]]],
+[["Choisis la bonne image",["📚 C'est :|la librairie|la pharmacie,le magasin de vélos","💊 C'est :|la pharmacie|la librairie,le magasin de plage","🚲 C'est :|le magasin de vélos|la librairie,la pharmacie","🏖️ C'est :|le magasin de plage|la pharmacie,la librairie"]],["Vrai ou Faux",["📚 C'est la librairie.|Vrai|Faux","💊 C'est le magasin de vélos.|Faux|Vrai","🚲 C'est le magasin de vélos.|Vrai|Faux","🏖️ C'est la pharmacie.|Faux|Vrai"]],["Écris le mot",["t:💊 C'est la ___ .|pharmacie","t:📚 C'est la ___ .|librairie","t:🚲 C'est le magasin de ___ .|vélos","t:🏖️ C'est le magasin de ___ .|plage"]]],
+[["QCM · Quel jour ?",["Après lundi, c'est :|mardi|jeudi,samedi","Après mardi, c'est :|mercredi|jeudi,lundi","Après vendredi, c'est :|samedi|jeudi,dimanche","Après samedi, c'est :|dimanche|lundi,vendredi"]],["Vrai ou Faux",["Après mardi, c'est jeudi.|Faux|Vrai","Après lundi, c'est mardi.|Vrai|Faux","Après vendredi, c'est samedi.|Vrai|Faux","Après samedi, c'est mardi.|Faux|Vrai"]],["Écris le jour",["t:Après mercredi, c'est ___ .|jeudi","t:Après jeudi, c'est ___ .|vendredi","t:Après dimanche, c'est ___ .|lundi","t:Après lundi, c'est ___ .|mardi"]]],
+[["QCM · Quel nombre ?",["Soixante, c'est :|60|6,16","Trente, c'est :|30|3,13","Quarante, c'est :|40|14,4","Cinquante, c'est :|50|15,5"]],["Vrai ou Faux",["Quarante = 40.|Vrai|Faux","Cinquante = 15.|Faux|Vrai","Soixante = 60.|Vrai|Faux","Trente = 13.|Faux|Vrai"]],["Écris en lettres",["t:20 + 10 = ___ (en lettres)|trente","t:30 + 10 = ___ (en lettres)|quarante","t:40 + 10 = ___ (en lettres)|cinquante","t:50 + 10 = ___ (en lettres)|soixante"]]],
+[["Choisis la bonne image",["🏝️ C'est :|une île|un volcan,la mer","🌋 C'est :|un volcan|une île,la forêt","⛰️ C'est :|la montagne|la mer,la forêt","🌊 C'est :|la mer|la montagne,un volcan"]],["Vrai ou Faux",["🌋 C'est un volcan.|Vrai|Faux","🌊 C'est la montagne.|Faux|Vrai","🏝️ C'est une île.|Vrai|Faux","🌲 C'est la mer.|Faux|Vrai"]],["Écris le mot",["t:🏝️ C'est l' ___ .|île","t:🌋 C'est le ___ .|volcan","t:🌊 C'est la ___ .|mer","t:⛰️ C'est la ___ .|montagne"]]],
+[["QCM · Les traits",["👩 Elle a les cheveux :|longs|verts,courts","Les yeux de Léo sont bleus 🔵. Il a des yeux :|bleus|noirs,verts","👓 Il porte des :|lunettes|chaussures,boucles d'oreilles","🟢 Ce sont des :|boucles d'oreilles|lunettes,chaussures"]],["Vrai ou Faux",["👓 Il porte des lunettes.|Vrai|Faux","👩 Elle a les cheveux longs.|Vrai|Faux","🟢 Ce sont des boucles d'oreilles vertes.|Vrai|Faux","🟢 Ce sont des boucles d'oreilles roses.|Faux|Vrai"]],["Complète la phrase",["t:🟢 Ce sont des boucles d'oreilles ___ . (vertes / roses)|vertes","t:🔵 Il a les yeux ___ . (bleus / noirs)|bleus","t:👓 Il porte des ___ .|lunettes","t:👩 Elle a les cheveux ___ . (longs / courts)|longs"]]],
+[["QCM · Grand ou petit ?",["Il est ___ . (le contraire de petit)|grand|grande,petite","Elle est ___ . (le contraire de petite)|grande|grand,petit","Il est ___ . (le contraire de grand)|petit|petite,grande","Elle est ___ . (le contraire de grande)|petite|petit,grand"]],["Vrai ou Faux",["Elle est grande.|Vrai|Faux","Il est grande.|Faux|Vrai","Elle est petit.|Faux|Vrai","Il est grand.|Vrai|Faux"]],["Remets les mots en ordre",["o:Il est grand.","o:Elle est petite.","o:Elle a les cheveux longs.","o:Léo voyage en avion."]]]];
+// Banque de l'examen : 5 questions par thème (facile, facile, moyen, moyen, défi)
+const XP=[["Il ___ un livre.|a|as,ai","Tu ___ content.|es|est,as","Elle ___ un frère.|a|as,est","t:J'___ neuf ans.|ai","Elle ___ petite.|est|a,es"],
+["La fraise est ___ .|rouge|jaune,bleu","La banane est ___ .|jaune|verte,rose","La voiture est rouge.|Faux|Vrai","t:Le bus est ___ .|rouge","Choisis : bleu|🔵|🔴,🟡"],
+["🚌 Je voyage ___ .|en bus|en avion,à pied","Je voyage en pied.|Faux|Vrai","🚗 Je voyage ___ .|en voiture|à pied,en train","t:✈️ Je voyage en ___ .|avion","o:Laura voyage en avion."],
+["Pour les livres, je vais à la :|librairie|pharmacie,plage","💊 C'est la librairie.|Faux|Vrai","🏖️ C'est le magasin de :|plage|vélos,pharmacie","t:🚲 C'est le magasin de ___ .|vélos","o:C'est la pharmacie."],
+["Après jeudi, c'est :|vendredi|mercredi,samedi","Après dimanche, c'est lundi.|Vrai|Faux","t:Après mardi, c'est ___ .|mercredi","Après mercredi, c'est vendredi.|Faux|Vrai","o:Après lundi, c'est mardi."],
+["10 + 40 = ?|50|30,60","Quarante = 14.|Faux|Vrai","t:Écris 60 en lettres.|soixante","Trente, c'est 30.|Vrai|Faux","t:Écris 50 en lettres.|cinquante"],
+["🌲 C'est :|la forêt|la mer,un volcan","🏝️ C'est la mer.|Faux|Vrai","t:🌋 C'est un ___ .|volcan","o:C'est une île.","🌊 C'est la mer.|Vrai|Faux"],
+["Il a des yeux verts. 🔵|Faux|Vrai","o:Il porte des lunettes.","🟢 Ce sont des boucles d'oreilles :|vertes|roses,bleues","t:Elle a les ___ longs.|cheveux","Les boucles d'oreilles 🟢 sont vertes.|Vrai|Faux"],
+["Il est petit, elle est ___ .|petite|petit,grande","Il est grand, elle est ___ .|grande|grand,petit","Elle est grand.|Faux|Vrai","o:Elle est grande.","t:Il est ___ . (grande / grand)|grand"]];
+const $=i=>document.getElementById(i),shuf=a=>[...a].sort(()=>Math.random()-.5),pick=a=>a[Math.random()*a.length|0],
+esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
+N=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim(),
+chk=(q,v)=>v!=null&&v!==''&&(q.k=='t'?N(v)===N(q.a):v===q.a),
+L=p=>p>=90?['EXCELLENT !','🏆','Tu es un champion !']:p>=80?['TRÈS BIEN !','🏆','Bravo, continue !']:p>=70?['BIEN !','👍','Tu progresses !']:p>=50?['PEUT MIEUX FAIRE !','🙂','Courage, tu peux y arriver !']:["IL FAUT ENCORE S'ENTRAÎNER !",'💪','On continue ensemble, tu vas y arriver !'];
+function P(s){let k='c',p,a,o;if(s.startsWith('t:')){k='t';[p,a]=s.slice(2).split('|')}else if(s.startsWith('o:')){k='o';a=s.slice(2);p='Remets les mots en ordre :'}else{const x=s.split('|');p=x[0];a=x[1];o=[a,...x[2].split(',')]}return{k,p,a,o}}
+const EX=[];D.forEach((ts,t)=>ts.forEach(([n,qs])=>EX.push({t,n,q:qs.map(P)})));
+let S;try{S=JSON.parse(localStorage.getItem('hw1'))}catch(e){}S=S||{n:'',a:{},x:null};
+const save=()=>{try{localStorage.setItem('hw1',JSON.stringify(S))}catch(e){}};
+let snd=true,AC;function beep(ok){if(!snd)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();(ok?[660,880]:[300,230]).forEach((h,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=ok?'sine':'triangle';o.frequency.value=h;g.gain.value=.07;o.connect(g);g.connect(AC.destination);const t=AC.currentTime+i*.14;o.start(t);o.stop(t+.12)})}catch(e){}}
+function ST(){let ok=0,no=0,ed=0,sc=[],es=[],tp=TP.map(()=>[0,0]);EX.forEach((e,ei)=>{let o=0,n=0;e.q.forEach((_,i)=>{const v=S.a[ei+'.'+i];if(v===1){o++;tp[e.t][0]++}else if(v===0){n++;tp[e.t][1]++}});ok+=o;no+=n;if(o+n==e.q.length){ed++;const p=Math.round(o/e.q.length*100);sc.push(p);es.push(p)}else es.push(null)});return{ok,no,ed,sc,es,tp}}
+const TS=()=>{const t=ST().tp.map(a=>[...a]);if(S.x&&S.x.fin)S.x.r.t.forEach((a,i)=>{t[i][0]+=a[0];t[i][1]+=a[1]});return t};
+function upd(){const s=ST(),p=Math.round(s.ed/EX.length*100);$('dash').innerHTML=`<b>👤 ${esc(S.n||'Élève')}</b> · ${p}% · ✔ ${s.ed}/${EX.length} exercices · 🟢 ${s.ok} · 🔴 ${s.no} · ⭐ ${s.ok*10} pts<div class=bar><i style="width:${p}%"></i></div><small>${p<1?'Allez, on commence !':p<34?'Bravo ! Continue !':p<67?'Tu progresses !':p<100?'Très bien !':'Excellent travail !'}</small>`}
+const CARD=[];
+function showRes(ei){let o=0;const n=EX[ei].q.length;EX[ei].q.forEach((_,i)=>o+=S.a[ei+'.'+i]===1);const p=Math.round(o/n*100),l=L(p);CARD[ei].querySelector('.res').innerHTML=`<div class=rc><div class="${p>=80?'tr':''}" style="font-size:${p>=80?64:44}px">${l[1]}</div><h3>${esc(EX[ei].n)}</h3>✅ ${o} correcte(s) · ❌ ${n-o} incorrecte(s) · <b>${p}%</b><h3>${l[0]}</h3>${l[2]}</div>`}
+function att(id,ok,d,f){beep(ok);d.className='q '+(ok?'good':'bad');f.textContent=ok?pick(['✅ Bravo !','✅ Excellent !','✅ Très bien !']):pick(['❌ Essaie encore !','❌ Pas tout à fait !']);if(S.a[id]===undefined){S.a[id]=ok?1:0;save();upd();const ei=+id.split('.')[0];if(EX[ei].q.every((_,i)=>S.a[ei+'.'+i]!==undefined))showRes(ei)}}
+function qEl(q,id,ex,init,cb,num){const d=document.createElement('div'),c=document.createElement('div'),f=document.createElement('div'),p=document.createElement('div');d.className='q';p.className='p';c.className='ct';f.className='fb';p.textContent=num+'. '+q.p;d.append(p,c,f);
+if(q.k=='c'){(ex?q.o:shuf(q.o)).forEach(o=>{const b=document.createElement('button');b.className='o';b.textContent=o;if(/\p{Extended_Pictographic}/u.test(o))b.style.fontSize='34px';if(ex&&init===o)b.classList.add('sel');
+b.onclick=()=>{if(ex){[...c.children].forEach(x=>x.classList.remove('sel'));b.classList.add('sel');cb(o)}else{const r=o===q.a;b.classList.add(r?'ok':'no');if(r)[...c.children].forEach(x=>x.disabled=true);else b.disabled=true;att(id,r,d,f)}};c.append(b)})}
+else if(q.k=='t'){const i=document.createElement('input');i.placeholder='Écris ici…';i.value=init||'';const go=()=>{if(ex)return cb(i.value);if(!i.value.trim())return;const r=chk(q,i.value);if(r){i.disabled=true;i.className='ok';c.querySelector('button').disabled=true}else i.className='no';att(id,r,d,f)};c.append(i);if(ex)i.oninput=go;else{const b=document.createElement('button');b.textContent='Vérifier';b.onclick=go;i.onkeydown=e=>{if(e.key=='Enter')go()};c.append(b)}}
+else{const w=q.a.split(' '),pool=document.createElement('div'),out=document.createElement('div');out.className='out';pool.className='pool';let sh;do{sh=shuf(w)}while(w.length>1&&sh.join(' ')===q.a);let sel=init?init.split(' ').filter(Boolean):[];
+const chip=(t,fn)=>{const b=document.createElement('button');b.className='o';b.textContent=t;b.onclick=fn;return b},ch=()=>{if(ex)cb(sel.join(' '))};
+const draw=()=>{pool.innerHTML=out.innerHTML='';const rem=[...sh];sel.forEach(t=>{const i=rem.indexOf(t);if(i>-1)rem.splice(i,1)});rem.forEach(t=>pool.append(chip(t,()=>{sel.push(t);draw();ch()})));sel.forEach((t,j)=>out.append(chip(t,()=>{sel.splice(j,1);draw();ch()})))};draw();c.append(out,pool);
+if(!ex){const b=document.createElement('button');b.textContent='Vérifier';b.onclick=()=>{if(!sel.length)return;const r=sel.join(' ')===q.a;att(id,r,d,f);if(r)c.querySelectorAll('button').forEach(x=>x.disabled=true)};c.append(b)}}
+if(!ex&&S.a[id]!==undefined){d.className='q '+(S.a[id]?'good':'bad');f.textContent=S.a[id]?'✅ Réussi':'❌ Réponse : '+q.a}return d}
+// Exercices
+(function(){const ex=$('ex');let last=-1;EX.forEach((e,ei)=>{if(e.t!=last){last=e.t;const h=document.createElement('h2');h.id='t'+e.t;h.textContent=TI[e.t]+' '+(e.t+1)+'. '+TP[e.t];ex.append(h)}
+const c=document.createElement('section');c.className='card';const k=e.q[0].k;c.innerHTML='<h3></h3><p></p><div class=qs></div><div class=res></div>';c.querySelector('h3').textContent='Exercice '+(ei+1)+' · '+e.n;c.querySelector('p').textContent=k=='c'?'Clique sur la bonne réponse.':k=='t'?'Écris la réponse, puis clique sur Vérifier.':'Touche les mots dans le bon ordre.';
+e.q.forEach((q,i)=>c.querySelector('.qs').append(qEl(q,ei+'.'+i,0,null,null,i+1)));ex.append(c);CARD[ei]=c;if(e.q.every((_,i)=>S.a[ei+'.'+i]!==undefined))showRes(ei)})})();
+// Examen
+function rx(){const X=S.x,s=ST(),c=$('x');c.innerHTML='';
+if(!X){const un=s.ed<EX.length;c.innerHTML=`<div class=card><h2>🏆 GRAND EXAMEN FINAL</h2><p>45 questions · 9 thèmes · Facile, Moyen, Défi. Ses résultats sont séparés des exercices.</p><p>${un?'Termine d\'abord tous les exercices ('+s.ed+'/'+EX.length+').':'Tu es prêt(e) !'}</p><button id=st ${un?'disabled':''}>COMMENCER L'EXAMEN</button></div>`;
+$('st').onclick=()=>{if(ST().ed<EX.length)return;S.x={q:shuf(XP.flatMap((a,t)=>a.map((m,i)=>{const q=P(m);q.t=t;q.d=i<2?'Facile':i<4?'Moyen':'Défi';if(q.o)q.o=shuf(q.o);return q}))),a:[],i:0,fin:0};save();rx()}}
+else if(!X.fin){const i=X.i,q=X.q[i],n=X.q.length,an=X.a.filter(x=>x).length;c.innerHTML=`<div class=card><h2>GRAND EXAMEN FINAL</h2><div class=bar><i style="width:${an/n*100}%"></i></div><p>Question ${i+1}/${n} · ${q.d} · répondues : ${an}/${n}</p><div id=xq></div><div class=nv><button id=pv>◀ Précédent</button><button id=nx>Suivant ▶</button></div><div id=dots></div><button id=fn class=red>TERMINER L'EXAMEN</button></div>`;
+$('xq').append(qEl(q,'x'+i,1,X.a[i],v=>{X.a[i]=v;save()},i+1));
+$('pv').onclick=()=>{if(i>0){X.i--;save();rx()}};$('nx').onclick=()=>{if(i<n-1){X.i++;save();rx()}};
+X.q.forEach((_,j)=>{const b=document.createElement('button');b.textContent=j+1;if(X.a[j])b.className='dn';if(j==i)b.classList.add('cur');b.onclick=()=>{X.i=j;save();rx()};$('dots').append(b)});
+$('fn').onclick=()=>{const un=n-X.a.filter(x=>x).length;if(un&&!confirm(un+' question(s) sans réponse. Terminer quand même ?'))return;const t=TP.map(()=>[0,0]);let ok=0;X.q.forEach((q,j)=>{if(chk(q,X.a[j])){ok++;t[q.t][0]++}else t[q.t][1]++});X.r={ok,n,t};X.fin=1;save();rx()}}
+else{const r=X.r,p=Math.round(r.ok/r.n*100),l=L(p);c.innerHTML=`<div class=card style="text-align:center"><h2>Résultat de l'examen</h2><div class="${p>=80?'tr':''}" style="font-size:${p>=80?72:48}px">${l[1]}</div><h2>${l[0]}</h2><p><b>${r.ok}/${r.n}</b> · ${p}% · ✅ ${r.ok} · ❌ ${r.n-r.ok}</p><p>${l[2]}</p></div><div class=card><h3>Par thème</h3>${r.t.map((a,t)=>`<p>${TI[t]} ${TP[t]} : ${a[0]}/${a[0]+a[1]}<span class=bar><i style="width:${a[0]/(a[0]+a[1])*100}%"></i></span></p>`).join('')}</div><div class=card><h3>Correction des erreurs</h3>${X.q.map((q,j)=>chk(q,X.a[j])?'':`<p>${j+1}. ${esc(q.p)}<br>Ta réponse : ${esc(X.a[j]||'—')} · Bonne réponse : <b>${esc(q.a)}</b></p>`).join('')||'<p>Aucune erreur ! 🎉</p>'}<button id=rt class=np>Recommencer un nouvel examen</button></div>`;$('rt').onclick=()=>{S.x=null;save();rx()}}}
+// Mon progrès
+function rpg(){const s=ST(),pc=Math.round(s.ed/EX.length*100),avg=s.sc.length?Math.round(s.sc.reduce((a,b)=>a+b)/s.sc.length):0,xr=S.x&&S.x.fin?Math.round(S.x.r.ok/S.x.r.n*100)+'%':'—';
+$('pg').innerHTML=`<div class=card><h2>📈 MON PROGRÈS</h2><div class=grid><div><b>${pc}%</b>Terminé</div><div><b>${s.ed}</b>Exercices faits</div><div><b>${EX.length-s.ed}</b>À faire</div><div><b>${avg}%</b>Moyenne</div><div><b>${s.sc.length?Math.max(...s.sc)+'%':'—'}</b>Meilleur</div><div><b>${s.sc.length?Math.min(...s.sc)+'%':'—'}</b>Plus bas</div><div><b>${xr}</b>Examen final</div></div></div>
+<div class=card><h3>Mes 9 thèmes</h3>${TP.map((n,t)=>{const d=s.es.filter((v,i)=>EX[i].t==t&&v!==null).length,m=EX.filter(e=>e.t==t).length,a=s.tp[t][0]+s.tp[t][1],p=a?Math.round(s.tp[t][0]/a*100):0;return`<p>${TI[t]} ${n} — ${d}/${m} exercices · ${a?p+'%':'pas commencé'} ${a?(p>=80?'💪':p<60?'🔧':''):''}<span class=bar><i style="width:${p}%"></i></span></p>`}).join('')}</div>
+<div class=card><h3>Mes scores par exercice</h3><div class=chart>${s.es.map((v,i)=>`<i style="height:${v==null?4:Math.max(v,4)}%" class="${v==null?'':v>=80?'g':v>=50?'y':'r'}" title="Exercice ${i+1} : ${v==null?'—':v+'%'}"></i>`).join('')}</div><small>Vert ≥ 80% · Jaune ≥ 50% · Rouge < 50% · Gris : à faire</small></div>`}
+// Rapport
+function rrp(){const s=ST(),t=TS(),tot=t.map(a=>a[0]+a[1]),pc=t.map((a,i)=>tot[i]?Math.round(a[0]/tot[i]*100):null),ans=tot.reduce((a,b)=>a+b,0),ok=t.reduce((a,b)=>a+b[0],0),
+rp=s.ok+s.no?Math.round(s.ok/(s.ok+s.no)*100):0,xp=S.x&&S.x.fin?Math.round(S.x.r.ok/S.x.r.n*100)+'%':'pas encore passé',
+idx=TP.map((_,i)=>i),best=idx.filter(i=>pc[i]>=80).map(i=>TP[i].toLowerCase()),weak=idx.filter(i=>pc[i]!==null&&pc[i]<80).sort((a,b)=>pc[a]-pc[b]),todo=idx.filter(i=>pc[i]===null),g=ans?Math.round(ok/ans*100):0,
+ev=!ans?"Le travail n'a pas encore commencé. Courage : chaque exercice aide à progresser !":`${g>=90?'Excellent travail !':g>=80?'Très bon travail !':g>=70?'Bon travail !':g>=50?'Travail encourageant.':'Il faut persévérer.'} ${best.length?"L'élève maîtrise bien : "+best.join(', ')+'.':''} ${weak.length?'Il doit encore renforcer : '+weak.slice(0,3).map(i=>TP[i].toLowerCase()).join(', ')+'.':'Aucun point faible important.'}`;
+$('rp').innerHTML=`<div class=card><h2>RAPPORT FINAL DE L'ÉLÈVE</h2><p>👤 <b>${esc(S.n||'Élève')}</b> · 📅 ${new Date().toLocaleDateString('fr-FR')}</p><div class=grid><div><b>${s.ed}/${EX.length}</b>Exercices</div><div><b>${ans}</b>Questions</div><div><b>${ok}</b>Correctes</div><div><b>${ans-ok}</b>Incorrectes</div><div><b>${rp}%</b>Révision</div><div><b>${xp}</b>Examen final</div></div></div>
+<div class=card><h3>Analyse par thème</h3><table><tr><th>Thème<th>Rép.<th>✅<th>❌<th>%<th>Niveau</tr>${TP.map((n,i)=>`<tr><td>${TI[i]} ${n}<td>${tot[i]}<td>${t[i][0]}<td>${t[i][1]}<td>${pc[i]===null?'—':pc[i]+'%'}<td>${pc[i]===null?'—':L(pc[i])[0]}</tr>`).join('')}</table></div>
+<div class=card><h3>💪 Points forts</h3><p>${best.length?best.join(', '):'À découvrir : continue les exercices !'}</p><h3>🔧 À améliorer</h3><p>${weak.length?weak.map(i=>TP[i]+' ('+pc[i]+'%)').join(', '):'Rien de particulier.'}</p><h3>📝 Recommandations</h3><ul>${weak.map(i=>'<li>'+REC[i]).join('')}${todo.map(i=>'<li>Fais les exercices : '+TP[i]+'.').join('')}${!weak.length&&!todo.length?'<li>Continue ainsi et refais l\'examen pour garder le niveau !':''}</ul><h3>👩‍🏫 Évaluation de l'enseignant</h3><p>${ev}</p><button class=np onclick="window.print()">🖨️ IMPRIMER LE RAPPORT / PDF</button></div>`}
+// Navigation
+function show(v){document.querySelectorAll('.view').forEach((e,i)=>e.hidden=i!=v);document.querySelectorAll('nav [data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v==v));if(v==1)rx();if(v==2)rpg();if(v==3)rrp();scrollTo(0,0)}
+document.querySelectorAll('nav [data-v]').forEach(b=>b.onclick=()=>show(+b.dataset.v));
+$('sn').onclick=()=>{snd=!snd;$('sn').textContent=snd?'🔊':'🔇'};
+$('nm').value=S.n;$('go').onclick=()=>{S.n=$('nm').value.trim()||'Élève';save();upd();$('t0').scrollIntoView({behavior:'smooth'})};
+$('rs').onclick=()=>{if(confirm('Effacer tout ton progrès ? Cette action est définitive.')){try{localStorage.removeItem('hw1')}catch(e){}location.reload()}};
+upd();
+</script></body></html>
